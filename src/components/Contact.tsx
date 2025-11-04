@@ -37,7 +37,7 @@ const Contact = () => {
     });
   };
 
-  const whatsappNumber = "919876543210"; // Replace with actual number
+  const whatsappNumber = "919032944067"; // Replace with actual number
   const whatsappMessage = "Hi, I'm interested in your CCTV security services.";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
@@ -64,19 +64,19 @@ const Contact = () => {
                   {
                     icon: Phone,
                     label: "Phone",
-                    value: "+91 98765 43210",
-                    href: "tel:+919876543210",
+                    value: "+91 9032944067",
+                    href: "tel:+919032944067",
                   },
                   {
                     icon: Mail,
                     label: "Email",
-                    value: "info@securevision.com",
-                    href: "mailto:info@securevision.com",
+                    value: "info@slvtechnologies.com",
+                    href: "mailto:info@SLV Technologies.com",
                   },
                   {
                     icon: MapPin,
                     label: "Address",
-                    value: "123 Security Street, Tech City, IN 560001",
+                    value: "Chandragir, Tirupati.",
                     href: "#",
                   },
                 ].map((item, index) => {
@@ -121,7 +121,7 @@ const Contact = () => {
             {/* Map Placeholder */}
             <div className="bg-card border border-border rounded-lg overflow-hidden h-64">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.0!2d77.5946!3d12.9716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU4JzE3LjgiTiA3N8KwMzUnNDAuNiJF!5e0!3m2!1sen!2sin!4v1234567890"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3837.69835197782!2d79.4191795750593!3d13.628755486773498!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4d47d5b1d5322d%3A0xdeb29d6ab45d77fd!2sTirupati%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1730736000000!5m2!1sen!2sin"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
@@ -175,7 +175,7 @@ const Contact = () => {
                     type="tel"
                     value={formData.phone}
                     onChange={handleChange}
-                    placeholder="+91 98765 43210"
+                    placeholder="+91 9032944067"
                     required
                   />
                 </div>

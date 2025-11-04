@@ -38,19 +38,19 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
           {/* Company Info */}
           <div className="lg:col-span-2">
-            <h3 className="text-2xl font-bold text-primary mb-4">SecureVision</h3>
+            <h3 className="text-2xl font-bold text-primary mb-4">SLV Technologies</h3>
             <p className="text-muted-foreground mb-6 max-w-sm leading-relaxed">
               Your trusted partner for advanced CCTV security solutions. Protecting homes and businesses
               with cutting-edge technology and expert service.
             </p>
             <div className="space-y-3">
-              <a href="tel:+919876543210" className="flex items-center text-sm hover:text-primary transition-colors">
+              <a href="tel:+919032944067" className="flex items-center text-sm hover:text-primary transition-colors">
                 <Phone className="h-4 w-4 mr-2" />
-                +91 98765 43210
+                +91 9032944067
               </a>
-              <a href="mailto:info@securevision.com" className="flex items-center text-sm hover:text-primary transition-colors">
+              <a href="mailto:info@SLV Technologies.com" className="flex items-center text-sm hover:text-primary transition-colors">
                 <Mail className="h-4 w-4 mr-2" />
-                info@securevision.com
+                info@SLV Technologies.com
               </a>
               <div className="flex items-start text-sm">
                 <MapPin className="h-4 w-4 mr-2 mt-0.5 flex-shrink-0" />
@@ -116,7 +116,7 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             {/* Copyright */}
             <p className="text-sm text-muted-foreground">
-              © {currentYear} SecureVision. All rights reserved.
+              © {currentYear} SLV Technologies. All rights reserved.
             </p>
 
             {/* Social Links */}

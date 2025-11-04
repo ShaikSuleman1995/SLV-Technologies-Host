@@ -52,7 +52,7 @@ const Hero = () => {
             </Button>
             <Button variant="outline" size="xl" onClick={() => scrollToSection("#services")}>
               <Phone className="mr-2 h-5 w-5" />
-              Call: +91 98765 43210
+              Call: +91 9032944067
             </Button>
           </div>
 

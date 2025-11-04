@@ -1,4 +1,4 @@
-# SecureVision CCTV Website - Deployment & Setup Guide
+# SLV Technologies CCTV Website - Deployment & Setup Guide
 
 ## 🚀 Deployment to AWS S3
 
@@ -137,11 +137,11 @@ npm install @emailjs/browser
 Update WhatsApp number in `src/components/Contact.tsx`:
 
 ```typescript
-const whatsappNumber = "919876543210"; // Replace with your actual number (country code + number, no spaces or +)
+const whatsappNumber = "919032944067"; // Replace with your actual number (country code + number, no spaces or +)
 ```
 
 The format should be: `[country_code][phone_number]`
-Example: `919876543210` for +91 98765 43210
+Example: `919032944067` for +91 919032944067
 
 ---
 
@@ -151,7 +151,7 @@ Example: `919876543210` for +91 98765 43210
 
 #### 1. Company Name & Logo
 - Update in `src/components/Navbar.tsx` and `src/components/Footer.tsx`
-- Replace "SecureVision" with your company name
+- Replace "SLV Technologies" with your company name
 
 #### 2. Contact Details
 Update in `src/components/Contact.tsx` and `src/components/Footer.tsx`:
@@ -288,7 +288,7 @@ npm install
 
 ### WhatsApp link not working
 - Verify phone number format (no spaces, no +)
-- Test URL format: `https://wa.me/919876543210?text=Hello`
+- Test URL format: `https://wa.me/919032944067?text=Hello`
 
 ---
 
