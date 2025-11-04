@@ -50,12 +50,12 @@ const FAQ = () => {
   ];
 
   return (
-    <section className="py-20 md:py-28 bg-background">
+    <section className="py-20 md:py-28 bg-gradient-to-b from-background to-secondary/20">
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            Frequently Asked <span className="glow-cyan">Questions</span>
+            Frequently Asked <span className="text-gradient">Questions</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Got questions? We've got answers
@@ -69,7 +69,7 @@ const FAQ = () => {
               <AccordionItem
                 key={index}
                 value={`item-${index}`}
-                className="bg-card border border-border rounded-lg px-6 hover-glow transition-all"
+                className="bg-card border border-border rounded-xl px-6 shadow-soft hover-lift transition-all"
               >
                 <AccordionTrigger className="text-left hover:no-underline py-5">
                   <span className="font-semibold pr-4">{faq.question}</span>

@@ -35,12 +35,12 @@ const WhyChooseUs = () => {
   ];
 
   return (
-    <section id="why-us" className="py-20 md:py-28 bg-secondary/30">
+    <section id="why-us" className="py-20 md:py-28 bg-background">
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            Why <span className="glow-cyan">Choose Us</span>
+            Why <span className="text-gradient">Choose Us</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Experience the difference of working with security experts
@@ -57,7 +57,7 @@ const WhyChooseUs = () => {
                 className="flex flex-col items-center text-center group animate-fade-in-up"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
-                <div className="w-16 h-16 rounded-full bg-primary/10 border-2 border-primary/30 flex items-center justify-center mb-4 group-hover:border-primary group-hover:bg-primary/20 transition-all duration-300">
+                <div className="w-16 h-16 rounded-full bg-primary/5 border-2 border-primary/20 flex items-center justify-center mb-4 group-hover:border-primary group-hover:bg-primary/10 group-hover:shadow-soft transition-all duration-300">
                   <Icon className="h-8 w-8 text-primary" />
                 </div>
                 <h3 className="text-xl font-semibold mb-3">{reason.title}</h3>

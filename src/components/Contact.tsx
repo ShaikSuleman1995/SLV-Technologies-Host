@@ -42,12 +42,12 @@ const Contact = () => {
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
   return (
-    <section id="contact" className="py-20 md:py-28 bg-secondary/30">
+    <section id="contact" className="py-20 md:py-28 bg-gradient-to-b from-secondary/30 to-background">
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            Get In <span className="glow-cyan">Touch</span>
+            Get In <span className="text-gradient">Touch</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Ready to secure your property? Contact us for a free consultation
@@ -101,16 +101,16 @@ const Contact = () => {
             </div>
 
             {/* WhatsApp CTA */}
-            <div className="bg-card border border-border rounded-lg p-6 hover-glow">
+            <div className="bg-card border border-border rounded-xl p-6 shadow-soft hover-lift">
               <div className="flex items-center space-x-3 mb-4">
-                <MessageSquare className="h-6 w-6 text-primary" />
+                <MessageSquare className="h-6 w-6 text-accent" />
                 <h4 className="font-semibold">Chat on WhatsApp</h4>
               </div>
               <p className="text-sm text-muted-foreground mb-4">
                 Get instant responses to your queries
               </p>
               <Button
-                variant="hero"
+                variant="accent"
                 className="w-full"
                 onClick={() => window.open(whatsappUrl, "_blank")}
               >
@@ -195,7 +195,7 @@ const Contact = () => {
                   />
                 </div>
 
-                <Button type="submit" variant="hero" size="lg" className="w-full">
+                <Button type="submit" variant="default" size="lg" className="w-full">
                   Send Message
                 </Button>
               </form>

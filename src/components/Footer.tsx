@@ -38,8 +38,8 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
           {/* Company Info */}
           <div className="lg:col-span-2">
-            <h3 className="text-2xl font-bold glow-cyan mb-4">SecureVision</h3>
-            <p className="text-muted-foreground mb-6 max-w-sm">
+            <h3 className="text-2xl font-bold text-primary mb-4">SecureVision</h3>
+            <p className="text-muted-foreground mb-6 max-w-sm leading-relaxed">
               Your trusted partner for advanced CCTV security solutions. Protecting homes and businesses
               with cutting-edge technology and expert service.
             </p>
@@ -130,7 +130,7 @@ const Footer = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={social.label}
-                    className="w-10 h-10 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center hover:bg-primary/20 hover:border-primary transition-all"
+                    className="w-10 h-10 rounded-full bg-primary/5 border border-primary/20 flex items-center justify-center hover:bg-primary hover:text-primary-foreground hover:border-primary hover:shadow-soft transition-all"
                   >
                     <Icon className="h-5 w-5 text-primary" />
                   </a>

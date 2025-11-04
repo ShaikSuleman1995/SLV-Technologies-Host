@@ -25,12 +25,12 @@ const Process = () => {
   ];
 
   return (
-    <section className="py-20 md:py-28 bg-background">
+    <section className="py-20 md:py-28 bg-gradient-to-b from-secondary/20 to-background">
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            How It <span className="glow-cyan">Works</span>
+            How It <span className="text-gradient">Works</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Simple, transparent process from consultation to installation
@@ -53,12 +53,12 @@ const Process = () => {
                     style={{ animationDelay: `${index * 150}ms` }}
                   >
                     {/* Step Number */}
-                    <div className="absolute -top-4 -left-4 w-10 h-10 rounded-full bg-primary/20 border-2 border-primary flex items-center justify-center font-bold text-lg z-10">
+                    <div className="absolute -top-4 -left-4 w-10 h-10 rounded-full bg-accent/20 border-2 border-accent flex items-center justify-center font-bold text-lg z-10 shadow-soft">
                       {index + 1}
                     </div>
 
                     {/* Icon */}
-                    <div className="w-20 h-20 rounded-full bg-card border-2 border-primary/50 flex items-center justify-center mb-4 hover:border-primary hover:shadow-[0_0_30px_hsl(var(--glow-cyan)/0.5)] transition-all duration-300 relative z-10">
+                    <div className="w-20 h-20 rounded-full bg-card border-2 border-primary/30 flex items-center justify-center mb-4 hover:border-primary hover:shadow-medium transition-all duration-300 relative z-10 shadow-soft">
                       <Icon className="h-10 w-10 text-primary" />
                     </div>
 

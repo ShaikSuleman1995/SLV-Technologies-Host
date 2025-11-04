@@ -61,12 +61,12 @@ const Pricing = () => {
   };
 
   return (
-    <section id="pricing" className="py-20 md:py-28 bg-secondary/30">
+    <section id="pricing" className="py-20 md:py-28 bg-gradient-to-b from-secondary/20 to-background">
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            Flexible <span className="glow-cyan">Pricing</span>
+            Flexible <span className="text-gradient">Pricing</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Choose the perfect security package for your needs
@@ -78,8 +78,8 @@ const Pricing = () => {
           {plans.map((plan, index) => (
             <Card
               key={index}
-              className={`relative bg-card border-border hover-glow transition-all duration-300 animate-fade-in-up ${
-                plan.popular ? "border-primary shadow-lg scale-105" : ""
+              className={`relative bg-card border-border hover-lift transition-all duration-300 animate-fade-in-up ${
+                plan.popular ? "border-primary shadow-medium scale-105" : ""
               }`}
               style={{ animationDelay: `${index * 100}ms` }}
             >
@@ -110,7 +110,7 @@ const Pricing = () => {
 
               <CardFooter>
                 <Button
-                  variant={plan.popular ? "hero" : "hero-outline"}
+                  variant={plan.popular ? "default" : "outline"}
                   className="w-full"
                   size="lg"
                   onClick={scrollToContact}

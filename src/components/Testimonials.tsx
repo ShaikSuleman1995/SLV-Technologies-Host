@@ -43,12 +43,12 @@ const Testimonials = () => {
   ];
 
   return (
-    <section className="py-20 md:py-28 bg-background">
+    <section className="py-20 md:py-28 bg-gradient-to-b from-secondary/20 to-background">
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            Client <span className="glow-cyan">Testimonials</span>
+            Client <span className="text-gradient">Testimonials</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Don't just take our word for it - hear what our clients say
@@ -60,7 +60,7 @@ const Testimonials = () => {
           {testimonials.map((testimonial, index) => (
             <Card
               key={index}
-              className="bg-card border-border hover-glow transition-all duration-300 animate-fade-in-up"
+              className="bg-card border-border shadow-soft hover-lift transition-all duration-300 animate-fade-in-up"
               style={{ animationDelay: `${index * 100}ms` }}
             >
               <CardContent className="pt-6">

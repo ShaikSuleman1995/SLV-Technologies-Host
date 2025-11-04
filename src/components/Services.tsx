@@ -42,12 +42,12 @@ const Services = () => {
   ];
 
   return (
-    <section id="services" className="py-20 md:py-28 bg-background">
+    <section id="services" className="py-20 md:py-28 bg-gradient-to-b from-background to-secondary/20">
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            Our <span className="glow-cyan">Services</span>
+            Our <span className="text-gradient">Services</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Comprehensive security solutions tailored to your needs
@@ -61,15 +61,15 @@ const Services = () => {
             return (
               <Card
                 key={index}
-                className="bg-card border-border hover-glow transition-all duration-300 hover:scale-105 animate-fade-in-up"
+                className="bg-card border-border shadow-soft hover-lift transition-all duration-300 animate-fade-in-up"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
                 <CardHeader>
-                  <div className="w-14 h-14 rounded-lg bg-primary/10 border border-primary/30 flex items-center justify-center mb-4">
+                  <div className="w-14 h-14 rounded-xl bg-primary/5 border border-primary/20 flex items-center justify-center mb-4 shadow-soft">
                     <Icon className="h-7 w-7 text-primary" />
                   </div>
-                  <CardTitle className="text-xl">{service.title}</CardTitle>
-                  <CardDescription>{service.description}</CardDescription>
+                  <CardTitle className="text-xl mb-2">{service.title}</CardTitle>
+                  <CardDescription className="text-base">{service.description}</CardDescription>
                 </CardHeader>
                 <CardContent>
                   <ul className="space-y-2">

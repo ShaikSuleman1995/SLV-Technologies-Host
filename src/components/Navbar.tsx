@@ -33,17 +33,15 @@ const Navbar = () => {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-background/95 backdrop-blur-md border-b border-border shadow-lg" : "bg-transparent"
+        isScrolled ? "bg-background/95 backdrop-blur-lg border-b border-border shadow-soft" : "bg-background/60 backdrop-blur-sm"
       }`}
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16 md:h-20">
-          {/* Logo */}
-          <div className="flex items-center">
-            <a href="#home" className="text-2xl md:text-3xl font-bold glow-cyan">
+            {/* Logo */}
+            <a href="#home" className="text-2xl md:text-3xl font-bold text-primary">
               SecureVision
             </a>
-          </div>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
@@ -60,7 +58,7 @@ const Navbar = () => {
 
           {/* CTA Button */}
           <div className="hidden md:flex items-center space-x-4">
-            <Button variant="hero" size="lg" onClick={() => scrollToSection("#contact")}>
+            <Button variant="accent" size="lg" onClick={() => scrollToSection("#contact")}>
               <Phone className="mr-2 h-4 w-4" />
               Get Quote
             </Button>
@@ -75,9 +73,9 @@ const Navbar = () => {
           </button>
         </div>
 
-        {/* Mobile Menu */}
+          {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden py-4 border-t border-border bg-background/95 backdrop-blur-md">
+          <div className="md:hidden py-4 border-t border-border bg-background/98 backdrop-blur-lg shadow-medium">
             <div className="flex flex-col space-y-4">
               {navLinks.map((link) => (
                 <button
@@ -89,7 +87,7 @@ const Navbar = () => {
                 </button>
               ))}
               <div className="px-4 pt-2">
-                <Button variant="hero" className="w-full" onClick={() => scrollToSection("#contact")}>
+                <Button variant="accent" className="w-full" onClick={() => scrollToSection("#contact")}>
                   <Phone className="mr-2 h-4 w-4" />
                   Get Quote
                 </Button>
